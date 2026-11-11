@@ -42,10 +42,10 @@ The notebook was written for Google Colab: it mounts Google Drive and uses /cont
 # Repository Structure
 ```text
 .
-├── TNNs_vs_ResNet18_Brain_Breast_cancer.ipynb
+├── LICENSE 
 ├── README.md
-├── requirements.txt
-└── LICENSE
+├── TNNs_vs_ResNet18_Brain_Breast_cancer.ipynb
+└── requirements.txt
 ```
 # How to run
 Download the datasets from the links above.
